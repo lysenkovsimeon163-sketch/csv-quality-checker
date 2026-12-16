@@ -1,0 +1,5 @@
+order_id,quantity,unit_price
+DEMO-01,2,350.00
+DEMO-02,,99.50
+DEMO-01,3,200.00
+DEMO-03,0,ошибка
